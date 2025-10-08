@@ -1,0 +1,26 @@
+@model IEnumerable<Noticia>
+<h1>hola</h1>
+<p>El dia</p>
+
+<form asp-controller="Noticia" asp-action="TraerNoticia">
+    <select name="category" id="category">
+        <option value="business">Business</option>
+        <option value="technology">Technology</option>
+    </select>
+    <button type="submit">Enviar</button>
+</form>
+
+<Table>
+@foreach (var m in Model)
+{
+    <tr>
+        <td>@m.Id</td>
+        <td>@m.Name</td>
+        <td>@m.Author</td>
+        <td>@m.Title</td>
+        <td>@m.Description</td>
+        <td>@m.PublishedAt</td>
+        <td>@m.Url</td>
+    </tr>
+}
+</Table>
