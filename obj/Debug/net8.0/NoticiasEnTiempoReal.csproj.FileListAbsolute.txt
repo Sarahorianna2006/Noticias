@@ -132,3 +132,4 @@
 /home/sarah/RiderProjects/NoticiasEnTiempoReal/NoticiasEnTiempoReal/obj/Debug/net8.0/NoticiasEnTiempoReal.pdb
 /home/sarah/RiderProjects/NoticiasEnTiempoReal/NoticiasEnTiempoReal/obj/Debug/net8.0/NoticiasEnTiempoReal.genruntimeconfig.cache
 /home/sarah/RiderProjects/NoticiasEnTiempoReal/NoticiasEnTiempoReal/obj/Debug/net8.0/ref/NoticiasEnTiempoReal.dll
+/home/sarah/RiderProjects/NoticiasEnTiempoReal/NoticiasEnTiempoReal/obj/Debug/net8.0/NoticiasEnTiempoReal.sourcelink.json
