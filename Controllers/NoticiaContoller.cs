@@ -30,12 +30,12 @@ public IActionResult Index()
         catch (HttpRequestException e)
         {
             Console.WriteLine(e.Message);
-            Console.WriteLine("ERROR DE HTTP");
+            Console.WriteLine("Error al conectar con la api: " + e.Message);
             return RedirectToAction(nameof(Index));
         }
         catch (Exception e)
         {
-            Console.WriteLine("SARITA");
+            Console.WriteLine("Error no encontrado: " + e.Message);
             Console.WriteLine(e);
             return RedirectToAction(nameof(Index));
         }
